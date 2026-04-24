@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+*.db
+*.sqlite
+.env
+.env.*
+!.env.example
+*.js.map
+*.d.ts
+!jest.config.ts
+.vscode/
